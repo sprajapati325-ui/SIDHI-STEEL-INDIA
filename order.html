@@ -1,36 +1,26 @@
 <!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Place Order | SIDHI STEEL INDIA</title>
 <style>*{font-family:Arial;box-sizing:border-box}body{margin:0}header{background:#0A2342;padding:14px 5%;display:flex;justify-content:space-between}header a{color:#fff;text-decoration:none;font-weight:700}.box{max-width:550px;margin:30px auto;padding:25px;border:1px solid #ddd;border-radius:12px}.box input,.box select,.box textarea{width:100%;padding:11px;margin:7px 0;border:1px solid #ddd;border-radius:6px}.box button{width:100%;background:#25D366;padding:14px;border:0;font-weight:800;border-radius:6px;font-size:16px;cursor:pointer}</style></head>
 <body>
-<header><a href="index.html">SIDHI STEEL INDIA</a><span id="userInfo" style="color:#C9A86A;font-size:13px"></span></header>
+<header><a href="index.html">SIDHI STEEL INDIA</a><a href="products.html">Products</a></header>
 <div class="box">
 <h2 style="text-align:center;color:#0A2342">PLACE ORDER</h2>
-<p id="loginMsg" style="text-align:center;color:red"></p>
 <input id="name" placeholder="Your Name *">
 <input id="phone" placeholder="Your Phone *">
 <select id="product"><option>Steel Pipes</option><option>Steel Flanges</option><option>Copper Pipes</option><option>Copper Tubes</option><option>Aluminium Sheets</option><option>Aluminium Pipes</option><option>Brass Fittings</option><option>Metal Valves</option><option>Custom Fabrication</option></select>
-<input id="qty" placeholder="Quantity - e.g. 100 Pcs / 500 Kg" type="text">
+<input id="qty" placeholder="Quantity - e.g. 100 Pcs / 500 Kg">
 <textarea id="msg" placeholder="Size, Grade, Delivery City..."></textarea>
 <button onclick="placeOrder()">ORDER ON WHATSAPP →</button>
-<p style="font-size:12px;text-align:center;color:#666;margin-top:10px">Click karso etle order WhatsApp ma 9913371685 par moklai jashe</p>
+<p style="font-size:12px;text-align:center;color:#666;margin-top:10px">Order tamara WhatsApp 9913371685 par moklai jashe</p>
 </div>
 <script>
-let user = JSON.parse(localStorage.getItem('sidhi_user')||'null');
-if(!user){
-  document.getElementById('loginMsg').innerHTML = 'Pela Login karo. <a href="login.html">Login Here</a>';
-  localStorage.setItem('after_login','order.html');
-} else {
-  document.getElementById('userInfo').innerText = 'Hi, '+user.name;
-  document.getElementById('name').value = user.name;
-}
 function placeOrder(){
-  if(!user){ window.location.href='login.html'; return; }
   let name=document.getElementById('name').value;
   let phone=document.getElementById('phone').value;
   let product=document.getElementById('product').value;
   let qty=document.getElementById('qty').value;
   let m=document.getElementById('msg').value;
   if(!name||!phone){ alert('Name ane Phone lakho'); return; }
-  let text = `*NEW ORDER - SIDHI STEEL INDIA*%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Email:* ${user.email}%0A*Product:* ${product}%0A*Quantity:* ${qty}%0A*Details:* ${m}`;
+  let text = `*NEW ORDER - SIDHI STEEL INDIA*%0A%0A*Name:* ${name}%0A*Phone:* ${phone}%0A*Product:* ${product}%0A*Quantity:* ${qty}%0A*Details:* ${m}`;
   window.open(`https://wa.me/919913371685?text=${text}`, '_blank');
 }
 </script>

@@ -3,111 +3,77 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SIDHI STEEL INDIA | Manufacturer & Exporter of Steel Pipe Fittings</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<title>SIDHI STEEL INDIA | Steel • Copper • Aluminium • Metal</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif}
-:root{--navy:#0A2342;--navy2:#0E2F57;--gold:#C9A86A;--gold2:#E8C884;--light:#F6F3ED;--dark:#111}
-.topbar{background:#071A33;color:#fff;font-size:13px;padding:8px 5%;display:flex;justify-content:space-between}
-.topbar a{color:var(--gold);text-decoration:none;font-weight:600}
-header{background:var(--navy);padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99}
-.logo{color:#fff;font-size:26px;font-weight:800;line-height:1}
-.logo span{color:var(--gold);font-size:11px;letter-spacing:2px;display:block;font-weight:600}
-nav a{color:#fff;text-decoration:none;margin:0 12px;font-size:14px;font-weight:600}
-.btn{background:var(--gold);color:#0A2342!important;padding:11px 22px;border-radius:6px;font-weight:800;text-decoration:none;display:inline-block}
-.btn-outline{border:1.5px solid var(--gold);color:#fff;padding:11px 22px;border-radius:6px;font-weight:700;text-decoration:none;display:inline-block}
-.hero{background:linear-gradient(90deg,#0A2342 48%,rgba(10,35,66,.2)),url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=1600&q=80');background-size:cover;background-position:center;color:#fff;padding:70px 5%}
-.hero small{color:var(--gold);letter-spacing:2px;font-weight:700}
-.hero h1{font-size:48px;line-height:1.1;margin:14px 0;font-family:'Playfair Display',serif}
-.hero p{max-width:600px;color:#ddd;line-height:1.6;margin-bottom:22px}
-.badges{margin-top:22px;display:flex;gap:10px;flex-wrap:wrap}
-.badges span{border:1px solid #ffffff55;padding:7px 12px;border-radius:20px;font-size:12px}
-.section{padding:55px 5%}
-.section h2{text-align:center;font-size:32px;color:var(--navy)}
-.section h2:after{content:'';display:block;width:70px;height:3px;background:var(--gold);margin:10px auto}
-.sub{text-align:center;color:#666;margin-bottom:30px}
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.card{border:1.5px solid #0A2342;border-radius:12px;overflow:hidden;background:#fff;text-align:center;padding-bottom:16px}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+header{background:#0A2342;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:99}
+.logo{color:#fff;font-size:22px;font-weight:800;line-height:1.1}.logo span{color:#C9A86A;font-size:10px;letter-spacing:2px}
+nav a{color:#fff;text-decoration:none;margin:0 12px;font-weight:600;font-size:14px}
+nav a:hover{color:#C9A86A}
+.btn{background:#C9A86A;color:#0A2342;padding:10px 20px;border-radius:6px;font-weight:800;text-decoration:none;font-size:14px}
+.hero{background:#0A2342;color:#fff;text-align:center;padding:60px 5%}
+.hero h1{font-size:38px;color:#C9A86A}.hero h1 span{color:#fff;display:block;font-size:18px;margin-top:8px}
+.hero p{color:#ddd;margin:15px auto;max-width:700px;line-height:1.6}
+.hero-btns a{display:inline-block;padding:13px 28px;border-radius:6px;font-weight:800;text-decoration:none;margin:5px}
+.btn-gold{background:#C9A86A;color:#0A2342}.btn-outline{border:1px solid #C9A86A;color:#C9A86A}
+.sec{padding:50px 5%}.sec h2{text-align:center;color:#0A2342;font-size:30px}.sec p.sub{text-align:center;color:#666;margin:10px 0 30px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.card{border:1px solid #eee;border-radius:12px;overflow:hidden;text-align:center;padding-bottom:14px;background:#fff;box-shadow:0 3px 12px rgba(0,0,0,0.06)}
 .card img{width:100%;height:170px;object-fit:cover}
-.card h3{margin:12px 0 6px;color:var(--navy)}
-.card p{font-size:13px;color:#666;padding:0 12px;line-height:1.5}
-.card a{color:var(--gold);font-weight:700;font-size:13px;text-decoration:none}
-.why{background:var(--navy);color:#fff;display:grid;grid-template-columns:2fr 1fr;gap:30px}
-.why h2{color:var(--gold);text-align:left}
-.why h2:after{margin:10px 0}
-.points{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
-.points b{display:block}
-.points p{font-size:13px;color:#ccc;line-height:1.5}
-.formbox{background:#fff;color:#111;padding:22px;border-radius:12px}
-.formbox h3{text-align:center}
-.formbox input,.formbox select,.formbox textarea{width:100%;padding:10px;border:1px solid #ddd;border-radius:6px;margin:6px 0}
-.formbox button{width:100%;background:var(--gold);border:0;padding:12px;font-weight:800;border-radius:6px;cursor:pointer}
-footer{background:#071A33;color:#ccc;padding:40px 5%;display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:20px;font-size:14px;line-height:1.7}
-footer h4{color:var(--gold);margin-bottom:10px}
-.copy{text-align:center;background:#041226;color:#888;padding:12px;font-size:12px}
-@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}.why{grid-template-columns:1fr}nav{display:none}.hero h1{font-size:32px}footer{grid-template-columns:1fr}}
+.card h3{margin:12px 0 6px;color:#0A2342}.card p{font-size:13px;color:#666;padding:0 10px;line-height:1.5}
+.card a{display:inline-block;margin-top:10px;background:#0A2342;color:#fff;padding:8px 18px;border-radius:5px;text-decoration:none;font-size:13px;font-weight:700}
+.why{background:#0A2342;color:#fff;text-align:center;padding:45px 5%}
+.why h2{color:#C9A86A;font-size:28px}.why-box{display:flex;justify-content:center;gap:30px;margin-top:25px;flex-wrap:wrap}
+.why-box div{font-weight:700}
+footer{background:#071A33;color:#ccc;text-align:center;padding:25px;font-size:13px;line-height:1.8}
+footer a{color:#C9A86A;text-decoration:none}
+@media(max-width:800px){.grid{grid-template-columns:1fr 1fr}nav{display:none}.hero h1{font-size:28px}}
 </style>
 </head>
 <body>
 
-<div class="topbar"><span>📍 Plot No. 45, Industrial Area, Ludhiana, Punjab, India</span><span>📞 <a href="tel:+919876512345">+91 98765 12345</a> &nbsp; ✉️ sales@sidhisteelindia.com</span></div>
-
 <header>
-<div class="logo">SIDHI STEEL INDIA<span>GLOBAL MANUFACTURER • SUPPLIER • EXPORTER</span></div>
-<nav><a href="#">Home</a><a href="#products">Products</a><a href="#why">Why Us</a><a href="#contact">Contact</a></nav>
-<a class="btn" href="#quote">Get Factory Rates →</a>
+<div class="logo">SIDHI STEEL INDIA<span>MANUFACTURER • SUPPLIER • EXPORTER</span></div>
+<nav>
+<a href="index.html">Home</a>
+<a href="products.html">Products</a>
+<a href="about.html">About Us</a>
+<a href="contact.html">Contact</a>
+</nav>
+<a class="btn" href="contact.html">Get Quote →</a>
 </header>
 
-<section class="hero">
-<small>TRUSTED STEEL SOLUTIONS SINCE 2008</small>
-<h1>Leading Manufacturer & Exporter of<br>Steel Pipe Fittings & Products</h1>
-<p>Specializing in Split Tee, Flanges, Elbows, Pipes & Custom Fabricated Fittings for Industrial, Oil & Gas, and Infrastructure Projects Worldwide.</p>
-<a class="btn" href="#quote">Get Factory Rates →</a> &nbsp; <a class="btn-outline" href="#">Download Company Profile</a>
-<div class="badges"><span>✓ ISO 9001:2015 Certified</span><span>✓ PED / CE / IBR Approved</span><span>✓ Exporting to 40+ Countries</span></div>
-</section>
+<div class="hero">
+<h1>SIDHI STEEL INDIA<span>Steel • Copper • Aluminium • Metal Products</span></h1>
+<p>High-quality pipes, sheets, fittings & custom metal products. Factory direct rates, ISO tested, Global export from Rajkot, Gujarat.</p>
+<div class="hero-btns">
+<a class="btn-gold" href="products.html">View All Products →</a>
+<a class="btn-outline" href="contact.html">Contact Us</a>
+</div>
+</div>
 
-<section class="section" id="products">
-<h2>OUR CORE PRODUCTS</h2>
-<p class="sub">Comprehensive range of steel fittings and pipes engineered to global standards</p>
+<div class="sec">
+<h2>Our Top Products</h2><p class="sub">4 Categories - Click any product to get quote</p>
 <div class="grid">
-<div class="card"><img src="https://images.unsplash.com/photo-1587293852726-70cdb56c2866?w=800&q=80"><h3>Split Tee</h3><p>Split-type tee fittings for hot tap & pipeline branching</p><br><a href="#">View Products →</a></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1616401784845-180882ba9ba8?w=800&q=80"><h3>Flanges</h3><p>Weld Neck • Slip-On • Blind • RTJ Flanges</p><br><a href="#">View Products →</a></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?w=800&q=80"><h3>Elbows</h3><p>45° • 90° • 180° — Seamless & Welded Elbows</p><br><a href="#">View Products →</a></div>
-<div class="card"><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=800&q=80"><h3>Pipes</h3><p>Seamless & ERW Pipes • Carbon Steel • Stainless Steel</p><br><a href="#">View Products →</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=800&q=80"><h3>Steel Pipes</h3><p>Seamless & ERW Steel Pipes</p><a href="products.html">View Products</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=800&q=80"><h3>Copper Pipes</h3><p>Plumbing & HVAC Copper Pipes</p><a href="products.html">View Products</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?w=800&q=80"><h3>Aluminium Sheets</h3><p>Sheets, Plates & Coils</p><a href="products.html">View Products</a></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1605152276897-4f618f831968?w=800&q=80"><h3>Brass Fittings</h3><p>Elbow, Tee, Valve & Fittings</p><a href="products.html">View Products</a></div>
 </div>
-</section>
+</div>
 
-<section class="section why" id="why">
-<div>
-<h2>WHY CHOOSE SIDHI STEEL INDIA</h2>
-<div class="points">
-<div><b>🌍 Global Exports</b><p>Supplying to Middle East, Europe, Southeast Asia & USA</p></div>
-<div><b>✅ Certified Quality</b><p>ISO 9001:2015 & IBR Certified Manufacturing</p></div>
-<div><b>⚙️ Custom Fabrication</b><p>Made to Drawing / Specification / Standards</p></div>
-<div><b>🚚 On-Time Delivery</b><p>Reliable Logistics & Export Packaging</p></div>
+<div class="why">
+<h2>WHY CHOOSE SIDHI STEEL INDIA?</h2>
+<div class="why-box"><div>✓ Premium Quality</div><div>✓ Factory Rates</div><div>✓ ISO Tested</div><div>✓ Fast Delivery Worldwide</div></div>
+<br><a href="contact.html" style="background:#C9A86A;color:#0A2342;padding:12px 25px;border-radius:6px;font-weight:800;text-decoration:none">Get Factory Rate →</a>
 </div>
-<br><span style="background:var(--gold);color:#0A2342;padding:10px 18px;border-radius:6px;font-weight:700;font-size:13px">Trusted by 1500+ Clients Globally | 15+ Years of Excellence</span>
-</div>
-<div class="formbox" id="quote">
-<h3>REQUEST A QUOTE</h3>
-<p style="font-size:12px;text-align:center;color:#666">Get a competitive factory quote within 24 hours.</p>
-<input placeholder="Your Full Name *">
-<input placeholder="Email *">
-<input placeholder="Phone *">
-<select><option>Select Product - Split Tee</option><option>Flanges</option><option>Elbows</option><option>Pipes</option><option>Other</option></select>
-<input placeholder="Quantity / Size e.g. 100 pcs / 6 inch SS316">
-<textarea placeholder="Message / Details"></textarea>
-<button onclick="alert('Thank you! We will contact you within 24 hours.')">SUBMIT REQUEST →</button>
-<p style="font-size:11px;text-align:center;margin-top:8px;color:#888">Confidential • Expert support • 24hr response</p>
-</div>
-</section>
 
-<footer id="contact">
-<div><h4>SIDHI STEEL INDIA</h4>Global Manufacturer, Supplier & Exporter of Steel Pipe Fittings, Flanges, Elbows & Pipes. Trusted for quality, precision, and timely delivery worldwide.</div>
-<div><h4>QUICK LINKS</h4>Home<br>Products<br>Quality<br>Certifications<br>Contact Us</div>
-<div><h4>CONTACT US</h4>Plot No. 45, Industrial Area, Ludhiana, Punjab, India<br>Email: sales@sidhisteelindia.com<br>Phone: +91 98765 12345</div>
+<footer>
+<b style="color:#fff;font-size:16px">SIDHI STEEL INDIA</b><br>
+Rajkot, Gujarat, India | sales@sidhisteelindia.com | +91 98765 12345<br>
+<a href="index.html">Home</a> | <a href="products.html">Products</a> | <a href="contact.html">Contact</a><br>
+© 2024 SIDHI STEEL INDIA. All Rights Reserved.
 </footer>
-<div class="copy">© 2024 SIDHI STEEL INDIA • All Rights Reserved • GST: 03ABCDE5678G1H9 • Privacy Policy | Terms & Conditions</div>
 
 </body>
 </html>
